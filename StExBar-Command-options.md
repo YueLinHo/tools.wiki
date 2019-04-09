@@ -1,4 +1,4 @@
-These options are from `\StExBar\src\SRBand.cpp`
+These options are copied from `\StExBar\src\SRBand.cpp`
 
 | options | |
 | --- | --- |
